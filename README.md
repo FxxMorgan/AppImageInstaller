@@ -1,5 +1,6 @@
 # AppImage Installer & Manager
 
+[![Release](https://img.shields.io/badge/Release-v1.0.0-4A6FA5.svg)](https://github.com/FxxMorgan/AppImageInstaller/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Fedora](https://img.shields.io/badge/Fedora-Workstation-294172.svg?logo=fedora&logoColor=white)](https://fedoraproject.org/)
 [![GNOME](https://img.shields.io/badge/GNOME-50-4a86cf.svg?logo=gnome&logoColor=white)](https://www.gnome.org/)
@@ -64,7 +65,20 @@ Aunque existen herramientas genéricas para AppImages, la mayoría presentan pro
 
 ## Instalación
 
-Clona el repositorio y ejecuta el instalador del sistema:
+### Opción 1: Paquetes Nativos (.rpm y .deb)
+
+Descarga el paquete listo para instalar desde la sección de [Releases de GitHub](https://github.com/FxxMorgan/AppImageInstaller/releases):
+
+- **Fedora / RHEL / openSUSE (.rpm)**:
+  ```bash
+  sudo dnf install ./appimage-installer-1.0.0-1.fc44.noarch.rpm
+  ```
+- **Ubuntu / Debian / Linux Mint (.deb)**:
+  ```bash
+  sudo apt install ./appimage-installer_1.0.0_all.deb
+  ```
+
+### Opción 2: Instalación directa desde el repositorio
 
 ```bash
 git clone https://github.com/FxxMorgan/AppImageInstaller.git
