@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- Soft ambient shadow -->
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.08" />
+    </filter>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="box-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A6FA5" />
+      <stop offset="100%" stop-color="#3B5B88" />
+    </linearGradient>
+    <linearGradient id="arrow-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7EA172" />
+      <stop offset="100%" stop-color="#68A678" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Squircle Card -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bg-grad)" stroke="#E2E8F0" stroke-width="2" filter="url(#soft-shadow)" />
+
+  <!-- Inner Package / Box Outline -->
+  <path d="M64 24 L96 40 L96 76 L64 94 L32 76 L32 40 Z" fill="none" stroke="url(#box-grad)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 24 L64 58" stroke="url(#box-grad)" stroke-width="4" stroke-linecap="round" />
+  <path d="M32 40 L64 58 L96 40" stroke="url(#box-grad)" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Install / Downward Arrow Emblem -->
+  <g transform="translate(64, 82)">
+    <circle cx="0" cy="0" r="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+    <circle cx="0" cy="0" r="18" fill="url(#arrow-grad)" />
+    <!-- Down Arrow Icon -->
+    <path d="M0 -8 L0 7" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M-5 2 L0 8 L5 2" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
