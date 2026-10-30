@@ -10,6 +10,15 @@ Un instalador y gestor integral para aplicaciones **AppImage** en Fedora Linux y
 
 ---
 
+## 📸 Capturas de Pantalla
+
+| Panel Principal (Dashboard y Aplicaciones) | Asistente de Instalación e Integración |
+| :---: | :---: |
+| ![Panel Principal](assets/screenshots/dashboard.png) | ![Asistente de Instalación](assets/screenshots/install_dialog.png) |
+| *Zona Drag & Drop y listado de aplicaciones instaladas* | *Detección de iconos, comando en terminal y accesos directos* |
+
+---
+
 ## 💡 ¿Por qué esta herramienta?
 
 Aunque existen herramientas genéricas para AppImages, la mayoría presentan problemas en distribuciones modernas como **Fedora 40/41/42/43/44**:
@@ -123,4 +132,4 @@ appimage-installer check-deps --fix
 
 ## 📄 Licencia
 
-Este proyecto está bajo la Licencia [MIT](LICENSE). Desarrollado por [Fernando Tolosa (FxxMorgan)](https://github.com/FxxMorgan).
+Este proyecto está bajo la Licencia [MIT](LICENSE). Desarrollado por [Fernando Solis Morgan (FxxMorgan)](https://github.com/FxxMorgan).
