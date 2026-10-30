@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appimage-installer"
+version = "1.0.0"
+description = "Modern AppImage installer & manager with native GTK4/Libadwaita GUI and CLI for Fedora / Linux GNOME"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Fernando Tolosa", email = "feer@fxxmorgan.qzz.io" }
+]
+maintainers = [
+    { name = "FxxMorgan" }
+]
+keywords = [
+    "appimage",
+    "installer",
+    "fedora",
+    "gnome",
+    "libadwaita",
+    "gtk4",
+    "package-manager",
+    "linux-desktop"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: System :: Installation/Setup",
+    "Topic :: Desktop Environment :: Gnome",
+]
+
+[project.urls]
+Homepage = "https://github.com/FxxMorgan/AppImageInstaller"
+Documentation = "https://github.com/FxxMorgan/AppImageInstaller#readme"
+Repository = "https://github.com/FxxMorgan/AppImageInstaller.git"
+"Bug Tracker" = "https://github.com/FxxMorgan/AppImageInstaller/issues"
+
+[project.scripts]
+appimage-installer = "appimage_installer.cli:main"
+appimage-install = "appimage_installer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["appimage_installer*"]
