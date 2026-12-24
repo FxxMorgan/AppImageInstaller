@@ -1,0 +1,30 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  release:
+    name: Create GitHub Release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Build Tarball
+        run: |
+          tar -czf appimage-installer-${{ github.ref_name }}.tar.gz \
+            --exclude='.git' \
+            --exclude='__pycache__' \
+            --exclude='*.pyc' \
+            .
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: appimage-installer-${{ github.ref_name }}.tar.gz
+          generate_release_notes: true

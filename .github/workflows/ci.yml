@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    name: Code & Desktop Validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install System Dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y desktop-file-utils libgirepository1.0-dev gir1.2-gtk-4.0 gir1.2-adw-1
+
+      - name: Install Python Package
+        run: |
+          python -m pip install --upgrade pip
+          pip install .
+
+      - name: Validate Desktop File
+        run: |
+          desktop-file-validate assets/appimage-installer.desktop
+
+      - name: Python Syntax & Core Unit Check
+        run: |
+          python -m py_compile appimage_installer/*.py
+          python -c "from appimage_installer import __version__, core; print('Version:', __version__)"
